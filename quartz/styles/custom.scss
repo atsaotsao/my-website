@@ -1083,8 +1083,8 @@ scrollbar-width: thin !important;
   img[src*="myart-stiching"]:not(.gallery-artwork-image):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]),
   img[src*="attachments/myart"]:not(.gallery-artwork-image):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]),
   article img:first-of-type:not(.gallery-artwork-image):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]),
-  .popover-hint img:not(.gallery-artwork-image):not(.gallery-art-preview img):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]),
-  .page-header img:not(.gallery-artwork-image):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]),
+  .popover-hint img:not(.gallery-artwork-image):not(.gallery-art-preview img):not(.photo-carousel img):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]),
+  .page-header img:not(.gallery-artwork-image):not(.photo-carousel img):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]),
   main img:first-child:not(.gallery-artwork-image):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]),
   p img:first-of-type:not(.gallery-artwork-image):not([alt="divider"]):not([alt="accent"]):not([alt="banner"]):not([alt="small"]):not([alt="medium"]):not([alt="icon"]):not([alt="full"]):not([alt="hero"]) {
     width: 100vw !important;

@@ -108,7 +108,7 @@ if (isSlideshow && slideshowImages.length > 0) {
 }
           
           return (
-            <div key={file.slug} className={`gallery-art-item ${isForSale ? 'for-sale' : ''} ${isSold ? 'sold' : ''} ${isGift ? 'gift' : ''} ${isSlideshow ? 'slideshow' : ''}`}>
+            <div key={file.slug} className={`gallery-art-item ${isForSale ? 'for-sale' : ''} ${isSold ? 'sold' : ''} ${isGift ? 'gift' : ''} ${isSlideshow ? 'slideshow' : ''} ${isSlideshow || forceNoDescription ? 'full-photo' : ''}`}>
               {imageSrc && (
                 <div className="gallery-art-preview">
                   <a href={`/${file.slug}`} className="internal">
@@ -377,6 +377,26 @@ export default ((opts?: Partial<FolderContentOptions>) => {
     
     .gallery-art-item:hover .gallery-artwork-image {
       transform: scale(1.05) !important;
+    }
+
+    /* Photo cards (my-photos, and slideshow covers anywhere): show the whole
+       frame at its natural shape instead of cropping it into a fixed-height box.
+       Specificity is bumped and !important repeated to beat the crop rules above. */
+    .art-gallery-container .gallery-art-item.full-photo .gallery-art-preview {
+      height: auto !important;
+    }
+
+    .art-gallery-container .gallery-art-item.full-photo .gallery-art-preview a {
+      height: auto !important;
+    }
+
+    .art-gallery-container .gallery-art-item.full-photo .gallery-artwork-image {
+      height: auto !important;
+      object-fit: contain !important;
+    }
+
+    .art-gallery-container .gallery-art-item.full-photo:hover .gallery-artwork-image {
+      transform: none !important;
     }
     
     .gallery-sale-badge {

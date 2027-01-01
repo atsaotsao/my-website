@@ -6,7 +6,7 @@ type: 📸
 published: 2026-09-27
 priority: 4
 creation date: 2026-09-27 13:56
-modified: 2026-11-01 13:51:26
+modified: 2027-01-01 23:07:00
 publish: true
 ---
 Sometimes my unconscious speaks to me in a song or melody.
